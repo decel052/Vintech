@@ -1,0 +1,61 @@
+{
+  "products": {
+    "count": 92,
+    "correct": 92,
+    "min": 110,
+    "max": 1105
+  },
+  "filter": [
+    {
+      "id": "pMin",
+      "min": "110",
+      "max": "1105",
+      "value": "110",
+      "step": "5",
+      "valid": true
+    },
+    {
+      "id": "pMax",
+      "min": "110",
+      "max": "1105",
+      "value": "1105",
+      "step": "5",
+      "valid": true
+    },
+    {
+      "id": "rMin",
+      "min": "110",
+      "max": "1105",
+      "value": "110",
+      "step": "5",
+      "valid": true
+    },
+    {
+      "id": "rMax",
+      "min": "110",
+      "max": "1105",
+      "value": "1105",
+      "step": "5",
+      "valid": true
+    }
+  ],
+  "cards": {
+    "n": 92,
+    "discounted": 92,
+    "first": "Qiymət 1105 AZN\n1105\nAZN\n1299 AZN\n−15%"
+  },
+  "detail": "1105\nAZN\n1299 AZN\n−15%\nStok barədə soruş",
+  "order": "https://wa.me/994517069031?text=Salam, VINTECH kataloqunda Canon PowerShot G1 X Mark II (Qara) modeli ilə maraqlanıram. Qiyməti 1105 AZN. Mövcudluğu və komplekti dəqiqləşdirə bilərsiniz?",
+  "idempotence": true,
+  "filter_200": {
+    "count": 40,
+    "allUnder": true
+  },
+  "mobile": {
+    "viewport": 390,
+    "document": 390,
+    "card": 173.0625,
+    "price": "Qiymət 1105 AZN\n1105\nAZN\n1299 AZN\n−15%"
+  },
+  "page_errors": []
+}

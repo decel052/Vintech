@@ -1,0 +1,86 @@
+{
+  "intro": true,
+  "prices": {
+    "n": 92,
+    "ok": true
+  },
+  "matrix": {
+    "n": 10000,
+    "tiers": [
+      1036,
+      1963,
+      3080,
+      3921
+    ],
+    "cats": {
+      "portrait": 6082,
+      "nature": 1341,
+      "city": 2577
+    },
+    "repeats": 0,
+    "photoRepeats": 0,
+    "emptyTierTest": true
+  },
+  "atmosphere1": [
+    [
+      "dusk",
+      "assets/gallery-preview/new-125.webp"
+    ],
+    [
+      "street",
+      "assets/gallery-preview/new-171.webp"
+    ],
+    [
+      "flash",
+      "assets/gallery-preview/new-269.webp"
+    ]
+  ],
+  "intro_dismissed": true,
+  "gift": {
+    "open": true,
+    "opacity": "1",
+    "price": "Sony DSC-W530 · \n220 AZN\n259 AZN\n−15%"
+  },
+  "drag_changed": true,
+  "capture_matches": true,
+  "flash_changed": true,
+  "zoom_capture_matches": true,
+  "png": "VINTECH-frame.png",
+  "vibe_title": "Vibe Match",
+  "academy_360": {
+    "dialog": 324,
+    "scroll": 324,
+    "body": 360,
+    "viewport": 360,
+    "heroHidden": false
+  },
+  "academy_390": {
+    "dialog": 354,
+    "scroll": 354,
+    "body": 390,
+    "viewport": 390,
+    "heroHidden": false
+  },
+  "academy_430": {
+    "dialog": 394,
+    "scroll": 394,
+    "body": 430,
+    "viewport": 430,
+    "heroHidden": false
+  },
+  "academy_1440": {
+    "dialog": 878,
+    "scroll": 878,
+    "body": 1440,
+    "viewport": 1440,
+    "heroHidden": false
+  },
+  "touch_changed": true,
+  "mobile_lab": {
+    "width": 354,
+    "scroll": 354
+  },
+  "afterglow_ready": true,
+  "errors": [],
+  "failed_local": []
+}

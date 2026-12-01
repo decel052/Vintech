@@ -1,1 +1,7 @@
-VINTECH.az — 2027. Tam sayt. ZIP-i boş qovluğa çıxarın; index.html və assets qovluğu eyni səviyyədə olmalıdır. GitHub Desktop-da bu faylları repository qovluğuna köçürün. Əvvəlki ZIP-lər tələb olunmur. Qalereya fotoları modelə uyğun vizual nümunələrdir; real mənşəyi təsdiqlənən fotolarda mənbə məlumatları saxlanılır. Audit: gallery-audit.json və cleanup-audit.json.
+VINTECH.az — Final Refinement 2027
+
+Tam ZIP-i çıxarın və index.html faylını açın. Hissəli paketlər: hamısını eyni qovluğa çıxarın. Yeniləmə ZIP-i yalnız əvvəlki Winter Experience 2027 saytının kök qovluğuna çıxarılmalıdır.
+
+3 yeni istifadəçi fotosu müvafiq yerlərdədir; faktiki kamera çəkilişi kimi təsdiqlənməyib. Bayram seçimi əvvəlki versiyaya qaytarılıb. 92 məhsulun 15% yuvarlaq endirimli qiymətləri saxlanılıb.
+
+Audit: delivery-audit.json və winter-test.json. Chromium brauzerində lokal HTTPS simulyasiyası; file:// birbaşa açılış mühitdə bloklanır. Safari, Firefox, Edge və fiziki telefonlarda sınaq aparılmayıb. Lighthouse nəticəsi yoxdur.

@@ -1,0 +1,54 @@
+{
+  "gallery_count": 92,
+  "image_replacements": [
+    {
+      "frame": 147,
+      "source": "ChatGPT Image Nov 30, 2026, 07_20_53 PM-3(1).webp",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "metadata_updates": 3,
+      "sample_model_verified": false
+    },
+    {
+      "frame": 320,
+      "source": "ChatGPT Image Nov 30, 2026, 07_20_51 PM-1(1).webp",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "metadata_updates": 3,
+      "sample_model_verified": false
+    },
+    {
+      "frame": 205,
+      "source": "ChatGPT Image Nov 30, 2026, 07_20_52 PM-2(2).webp",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "metadata_updates": 3,
+      "sample_model_verified": false
+    }
+  ],
+  "unchanged_assets": 1011,
+  "changed_assets": [
+    "assets/gallery/frame-147.webp",
+    "assets/gallery/frame-320.webp",
+    "assets/gallery/frame-205.webp",
+    "assets/canvas/273.js",
+    "assets/canvas/251.js",
+    "assets/canvas/270.js",
+    "assets/gallery-preview/new-320.webp",
+    "assets/gallery-preview/new-205.webp",
+    "assets/gallery-preview/new-147.webp"
+  ],
+  "holiday_widget_restored_from": "VINTECH_Rounded_2027",
+  "inline_scripts_validated": 16,
+  "missing_local_references": [],
+  "gallery_order_preserved": true,
+  "before_html_bytes": 1017119,
+  "after_html_bytes": 1012953,
+  "optimization": "Async decoding of literal lazy images; no assets removed."
+}
