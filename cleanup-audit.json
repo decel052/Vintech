@@ -1,0 +1,2659 @@
+{
+  "processed": [
+    {
+      "i": 1,
+      "method": "localized",
+      "detector_score": 0.932,
+      "original_size": [
+        1080,
+        1620
+      ],
+      "output_size": [
+        1080,
+        1620
+      ],
+      "bytes": 118246
+    },
+    {
+      "i": 3,
+      "method": "crop",
+      "detector_score": 0.914,
+      "original_size": [
+        940,
+        1138
+      ],
+      "output_size": [
+        940,
+        1071
+      ],
+      "bytes": 152574
+    },
+    {
+      "i": 4,
+      "method": "crop",
+      "detector_score": 0.815,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2011
+      ],
+      "bytes": 1468694
+    },
+    {
+      "i": 5,
+      "method": "crop",
+      "detector_score": 0.833,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 682656
+    },
+    {
+      "i": 6,
+      "method": "localized",
+      "detector_score": 0.869,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 158768
+    },
+    {
+      "i": 7,
+      "method": "crop",
+      "detector_score": 0.794,
+      "original_size": [
+        2560,
+        1920
+      ],
+      "output_size": [
+        2560,
+        1752
+      ],
+      "bytes": 1511442
+    },
+    {
+      "i": 8,
+      "method": "crop",
+      "detector_score": 0.806,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 777238
+    },
+    {
+      "i": 9,
+      "method": "crop",
+      "detector_score": 0.942,
+      "original_size": [
+        2731,
+        2048
+      ],
+      "output_size": [
+        2731,
+        1884
+      ],
+      "bytes": 371754
+    },
+    {
+      "i": 10,
+      "method": "localized",
+      "detector_score": 0.901,
+      "original_size": [
+        1080,
+        1920
+      ],
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 503450
+    },
+    {
+      "i": 11,
+      "method": "localized",
+      "detector_score": 0.679,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 452884
+    },
+    {
+      "i": 12,
+      "method": "crop",
+      "detector_score": 0.9,
+      "original_size": [
+        1600,
+        1200
+      ],
+      "output_size": [
+        1600,
+        1084
+      ],
+      "bytes": 615252
+    },
+    {
+      "i": 13,
+      "method": "crop",
+      "detector_score": 0.769,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1284
+      ],
+      "bytes": 624128
+    },
+    {
+      "i": 14,
+      "method": "crop",
+      "detector_score": 0.893,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1335
+      ],
+      "bytes": 510970
+    },
+    {
+      "i": 16,
+      "method": "crop",
+      "detector_score": 0.876,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 334528
+    },
+    {
+      "i": 18,
+      "method": "crop",
+      "detector_score": 0.79,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 1043576
+    },
+    {
+      "i": 19,
+      "method": "crop",
+      "detector_score": 0.767,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 1544514
+    },
+    {
+      "i": 21,
+      "method": "crop",
+      "detector_score": 0.915,
+      "original_size": [
+        2731,
+        2048
+      ],
+      "output_size": [
+        2731,
+        1884
+      ],
+      "bytes": 1039310
+    },
+    {
+      "i": 22,
+      "method": "crop",
+      "detector_score": 0.793,
+      "original_size": [
+        2560,
+        1920
+      ],
+      "output_size": [
+        2560,
+        1752
+      ],
+      "bytes": 935232
+    },
+    {
+      "i": 24,
+      "method": "crop",
+      "detector_score": 0.865,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1284
+      ],
+      "bytes": 455976
+    },
+    {
+      "i": 27,
+      "method": "crop",
+      "detector_score": 0.796,
+      "original_size": [
+        2560,
+        1712
+      ],
+      "output_size": [
+        2560,
+        1558
+      ],
+      "bytes": 615210
+    },
+    {
+      "i": 29,
+      "method": "crop",
+      "detector_score": 0.79,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1284
+      ],
+      "bytes": 528462
+    },
+    {
+      "i": 30,
+      "method": "crop",
+      "detector_score": 0.872,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1284
+      ],
+      "bytes": 646908
+    },
+    {
+      "i": 31,
+      "method": "crop",
+      "detector_score": 0.677,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 301810
+    },
+    {
+      "i": 32,
+      "method": "localized",
+      "detector_score": 0.931,
+      "original_size": [
+        1080,
+        1620
+      ],
+      "output_size": [
+        1080,
+        1620
+      ],
+      "bytes": 189724
+    },
+    {
+      "i": 33,
+      "method": "localized",
+      "detector_score": 0.8,
+      "original_size": [
+        2160,
+        3240
+      ],
+      "output_size": [
+        2160,
+        3240
+      ],
+      "bytes": 429062
+    },
+    {
+      "i": 34,
+      "method": "crop",
+      "detector_score": 0.814,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 515756
+    },
+    {
+      "i": 35,
+      "method": "localized",
+      "detector_score": 0.846,
+      "original_size": [
+        1536,
+        2048
+      ],
+      "output_size": [
+        1536,
+        2048
+      ],
+      "bytes": 374734
+    },
+    {
+      "i": 36,
+      "method": "crop",
+      "detector_score": 0.81,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 586936
+    },
+    {
+      "i": 37,
+      "method": "crop",
+      "detector_score": 0.831,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2004
+      ],
+      "bytes": 737128
+    },
+    {
+      "i": 38,
+      "method": "localized",
+      "detector_score": 0.919,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 192186
+    },
+    {
+      "i": 39,
+      "method": "crop",
+      "detector_score": 0.88,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 542724
+    },
+    {
+      "i": 40,
+      "method": "crop",
+      "detector_score": 0.775,
+      "original_size": [
+        1200,
+        900
+      ],
+      "output_size": [
+        1200,
+        839
+      ],
+      "bytes": 165546
+    },
+    {
+      "i": 43,
+      "method": "crop",
+      "detector_score": 0.866,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 353034
+    },
+    {
+      "i": 44,
+      "method": "localized",
+      "detector_score": 0.855,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 243718
+    },
+    {
+      "i": 49,
+      "method": "localized",
+      "detector_score": 0.933,
+      "original_size": [
+        1080,
+        1620
+      ],
+      "output_size": [
+        1080,
+        1620
+      ],
+      "bytes": 186320
+    },
+    {
+      "i": 51,
+      "method": "crop",
+      "detector_score": 0.841,
+      "original_size": [
+        1918,
+        1438
+      ],
+      "output_size": [
+        1918,
+        1331
+      ],
+      "bytes": 741534
+    },
+    {
+      "i": 53,
+      "method": "localized",
+      "detector_score": 0.839,
+      "original_size": [
+        2160,
+        3840
+      ],
+      "output_size": [
+        2160,
+        3840
+      ],
+      "bytes": 1386720
+    },
+    {
+      "i": 54,
+      "method": "crop",
+      "detector_score": 0.854,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 994806
+    },
+    {
+      "i": 56,
+      "method": "crop",
+      "detector_score": 0.858,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 1081646
+    },
+    {
+      "i": 59,
+      "method": "crop",
+      "detector_score": 0.806,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 814236
+    },
+    {
+      "i": 60,
+      "method": "crop",
+      "detector_score": 0.791,
+      "original_size": [
+        2560,
+        1920
+      ],
+      "output_size": [
+        2560,
+        1762
+      ],
+      "bytes": 1488230
+    },
+    {
+      "i": 62,
+      "method": "crop",
+      "detector_score": 0.723,
+      "original_size": [
+        2530,
+        1896
+      ],
+      "output_size": [
+        2530,
+        1732
+      ],
+      "bytes": 1524576
+    },
+    {
+      "i": 64,
+      "method": "localized",
+      "detector_score": 0.828,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 244920
+    },
+    {
+      "i": 65,
+      "method": "crop",
+      "detector_score": 0.806,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 974572
+    },
+    {
+      "i": 69,
+      "method": "crop",
+      "detector_score": 0.831,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        1000
+      ],
+      "bytes": 203910
+    },
+    {
+      "i": 72,
+      "method": "localized",
+      "detector_score": 0.94,
+      "original_size": [
+        849,
+        1132
+      ],
+      "output_size": [
+        849,
+        1132
+      ],
+      "bytes": 184208
+    },
+    {
+      "i": 73,
+      "method": "crop",
+      "detector_score": 0.866,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 1623850
+    },
+    {
+      "i": 74,
+      "method": "crop",
+      "detector_score": 0.798,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2004
+      ],
+      "bytes": 989184
+    },
+    {
+      "i": 76,
+      "method": "crop",
+      "detector_score": 0.789,
+      "original_size": [
+        1200,
+        900
+      ],
+      "output_size": [
+        1200,
+        839
+      ],
+      "bytes": 251366
+    },
+    {
+      "i": 77,
+      "method": "localized",
+      "detector_score": 0.818,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1012888
+    },
+    {
+      "i": 78,
+      "method": "crop",
+      "detector_score": 0.862,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 1043266
+    },
+    {
+      "i": 79,
+      "method": "crop",
+      "detector_score": 0.881,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 427100
+    },
+    {
+      "i": 80,
+      "method": "crop",
+      "detector_score": 0.775,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1335
+      ],
+      "bytes": 447176
+    },
+    {
+      "i": 81,
+      "method": "crop",
+      "detector_score": 0.765,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 803130
+    },
+    {
+      "i": 83,
+      "method": "crop",
+      "detector_score": 0.829,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1991
+      ],
+      "bytes": 810156
+    },
+    {
+      "i": 85,
+      "method": "crop",
+      "detector_score": 0.834,
+      "original_size": [
+        2864,
+        2148
+      ],
+      "output_size": [
+        2864,
+        1976
+      ],
+      "bytes": 970954
+    },
+    {
+      "i": 86,
+      "method": "crop",
+      "detector_score": 0.805,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 738616
+    },
+    {
+      "i": 87,
+      "method": "crop",
+      "detector_score": 0.804,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 1305670
+    },
+    {
+      "i": 89,
+      "method": "crop",
+      "detector_score": 0.897,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1332
+      ],
+      "bytes": 798742
+    },
+    {
+      "i": 90,
+      "method": "localized",
+      "detector_score": 0.965,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 309146
+    },
+    {
+      "i": 94,
+      "method": "crop",
+      "detector_score": 0.943,
+      "original_size": [
+        2731,
+        2048
+      ],
+      "output_size": [
+        2731,
+        1884
+      ],
+      "bytes": 328180
+    },
+    {
+      "i": 95,
+      "method": "localized",
+      "detector_score": 0.837,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1338722
+    },
+    {
+      "i": 96,
+      "method": "crop",
+      "detector_score": 0.862,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 624706
+    },
+    {
+      "i": 104,
+      "method": "crop",
+      "detector_score": 0.815,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2011
+      ],
+      "bytes": 940486
+    },
+    {
+      "i": 106,
+      "method": "crop",
+      "detector_score": 0.811,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 1166448
+    },
+    {
+      "i": 108,
+      "method": "crop",
+      "detector_score": 0.902,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1323
+      ],
+      "bytes": 655462
+    },
+    {
+      "i": 110,
+      "method": "crop",
+      "detector_score": 0.839,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 873196
+    },
+    {
+      "i": 111,
+      "method": "crop",
+      "detector_score": 0.774,
+      "original_size": [
+        1200,
+        898
+      ],
+      "output_size": [
+        1200,
+        832
+      ],
+      "bytes": 115412
+    },
+    {
+      "i": 112,
+      "method": "crop",
+      "detector_score": 0.773,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 1737932
+    },
+    {
+      "i": 113,
+      "method": "crop",
+      "detector_score": 0.856,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 522058
+    },
+    {
+      "i": 114,
+      "method": "crop",
+      "detector_score": 0.806,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 707760
+    },
+    {
+      "i": 115,
+      "method": "localized",
+      "detector_score": 0.807,
+      "original_size": [
+        1440,
+        1918
+      ],
+      "output_size": [
+        1440,
+        1918
+      ],
+      "bytes": 535752
+    },
+    {
+      "i": 116,
+      "method": "localized",
+      "detector_score": 0.934,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 41562
+    },
+    {
+      "i": 117,
+      "method": "crop",
+      "detector_score": 0.805,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 666176
+    },
+    {
+      "i": 119,
+      "method": "crop",
+      "detector_score": 0.789,
+      "original_size": [
+        1200,
+        900
+      ],
+      "output_size": [
+        1200,
+        839
+      ],
+      "bytes": 115200
+    },
+    {
+      "i": 120,
+      "method": "localized",
+      "detector_score": 0.865,
+      "original_size": [
+        1080,
+        1920
+      ],
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 517004
+    },
+    {
+      "i": 122,
+      "method": "crop",
+      "detector_score": 0.899,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1332
+      ],
+      "bytes": 837432
+    },
+    {
+      "i": 123,
+      "method": "crop",
+      "detector_score": 0.905,
+      "original_size": [
+        2731,
+        2048
+      ],
+      "output_size": [
+        2731,
+        1884
+      ],
+      "bytes": 604412
+    },
+    {
+      "i": 125,
+      "method": "crop",
+      "detector_score": 0.861,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 718552
+    },
+    {
+      "i": 126,
+      "method": "crop",
+      "detector_score": 0.888,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 581672
+    },
+    {
+      "i": 127,
+      "method": "localized",
+      "detector_score": 0.958,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 563520
+    },
+    {
+      "i": 130,
+      "method": "localized",
+      "detector_score": 0.965,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 891472
+    },
+    {
+      "i": 131,
+      "method": "crop",
+      "detector_score": 0.838,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 715520
+    },
+    {
+      "i": 132,
+      "method": "crop",
+      "detector_score": 0.891,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1335
+      ],
+      "bytes": 475258
+    },
+    {
+      "i": 133,
+      "method": "crop",
+      "detector_score": 0.855,
+      "original_size": [
+        2864,
+        2160
+      ],
+      "output_size": [
+        2864,
+        1990
+      ],
+      "bytes": 546566
+    },
+    {
+      "i": 134,
+      "method": "localized",
+      "detector_score": 0.829,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 198882
+    },
+    {
+      "i": 135,
+      "method": "crop",
+      "detector_score": 0.875,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1284
+      ],
+      "bytes": 744948
+    },
+    {
+      "i": 137,
+      "method": "localized",
+      "detector_score": 0.847,
+      "original_size": [
+        1536,
+        2048
+      ],
+      "output_size": [
+        1536,
+        2048
+      ],
+      "bytes": 745116
+    },
+    {
+      "i": 138,
+      "method": "localized",
+      "detector_score": 0.958,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1006500
+    },
+    {
+      "i": 139,
+      "method": "crop",
+      "detector_score": 0.9,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1332
+      ],
+      "bytes": 688516
+    },
+    {
+      "i": 140,
+      "method": "localized",
+      "detector_score": 0.929,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 173990
+    },
+    {
+      "i": 142,
+      "method": "crop",
+      "detector_score": 0.864,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 916256
+    },
+    {
+      "i": 143,
+      "method": "crop",
+      "detector_score": 0.936,
+      "original_size": [
+        2731,
+        2048
+      ],
+      "output_size": [
+        2731,
+        1884
+      ],
+      "bytes": 1134310
+    },
+    {
+      "i": 148,
+      "method": "localized",
+      "detector_score": 0.926,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 779948
+    },
+    {
+      "i": 149,
+      "method": "crop",
+      "detector_score": 0.903,
+      "original_size": [
+        1600,
+        1200
+      ],
+      "output_size": [
+        1600,
+        1084
+      ],
+      "bytes": 171312
+    },
+    {
+      "i": 150,
+      "method": "localized",
+      "detector_score": 0.942,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1224964
+    },
+    {
+      "i": 151,
+      "method": "crop",
+      "detector_score": 0.857,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 819912
+    },
+    {
+      "i": 154,
+      "method": "crop",
+      "detector_score": 0.836,
+      "original_size": [
+        2864,
+        2148
+      ],
+      "output_size": [
+        2864,
+        1976
+      ],
+      "bytes": 878272
+    },
+    {
+      "i": 155,
+      "method": "localized",
+      "detector_score": 0.831,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 177310
+    },
+    {
+      "i": 157,
+      "method": "localized",
+      "detector_score": 0.857,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1693574
+    },
+    {
+      "i": 159,
+      "method": "crop",
+      "detector_score": 0.844,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 797912
+    },
+    {
+      "i": 160,
+      "method": "localized",
+      "detector_score": 0.863,
+      "original_size": [
+        2160,
+        3240
+      ],
+      "output_size": [
+        2160,
+        3240
+      ],
+      "bytes": 648596
+    },
+    {
+      "i": 161,
+      "method": "crop",
+      "detector_score": 0.908,
+      "original_size": [
+        2731,
+        2048
+      ],
+      "output_size": [
+        2731,
+        1884
+      ],
+      "bytes": 1267254
+    },
+    {
+      "i": 162,
+      "method": "crop",
+      "detector_score": 0.861,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 636816
+    },
+    {
+      "i": 165,
+      "method": "crop",
+      "detector_score": 0.874,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        985
+      ],
+      "bytes": 172764
+    },
+    {
+      "i": 167,
+      "method": "crop",
+      "detector_score": 0.887,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1332
+      ],
+      "bytes": 454620
+    },
+    {
+      "i": 168,
+      "method": "localized",
+      "detector_score": 0.87,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 169014
+    },
+    {
+      "i": 170,
+      "method": "crop",
+      "detector_score": 0.928,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 694254
+    },
+    {
+      "i": 174,
+      "method": "localized",
+      "detector_score": 0.928,
+      "original_size": [
+        1080,
+        1620
+      ],
+      "output_size": [
+        1080,
+        1620
+      ],
+      "bytes": 220352
+    },
+    {
+      "i": 175,
+      "method": "localized",
+      "detector_score": 0.852,
+      "original_size": [
+        2160,
+        3240
+      ],
+      "output_size": [
+        2160,
+        3240
+      ],
+      "bytes": 1106972
+    },
+    {
+      "i": 177,
+      "method": "localized",
+      "detector_score": 0.832,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 89636
+    },
+    {
+      "i": 178,
+      "method": "crop",
+      "detector_score": 0.818,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 481808
+    },
+    {
+      "i": 179,
+      "method": "crop",
+      "detector_score": 0.872,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 827518
+    },
+    {
+      "i": 184,
+      "method": "crop",
+      "detector_score": 0.801,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 635106
+    },
+    {
+      "i": 185,
+      "method": "crop",
+      "detector_score": 0.819,
+      "original_size": [
+        2864,
+        2148
+      ],
+      "output_size": [
+        2864,
+        1976
+      ],
+      "bytes": 1715024
+    },
+    {
+      "i": 186,
+      "method": "localized",
+      "detector_score": 0.933,
+      "original_size": [
+        1080,
+        1620
+      ],
+      "output_size": [
+        1080,
+        1620
+      ],
+      "bytes": 294142
+    },
+    {
+      "i": 187,
+      "method": "crop",
+      "detector_score": 0.904,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1323
+      ],
+      "bytes": 532372
+    },
+    {
+      "i": 189,
+      "method": "crop",
+      "detector_score": 0.871,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 549286
+    },
+    {
+      "i": 190,
+      "method": "localized",
+      "detector_score": 0.847,
+      "original_size": [
+        1536,
+        2048
+      ],
+      "output_size": [
+        1536,
+        2048
+      ],
+      "bytes": 279214
+    },
+    {
+      "i": 192,
+      "method": "crop",
+      "detector_score": 0.793,
+      "original_size": [
+        2560,
+        1920
+      ],
+      "output_size": [
+        2560,
+        1762
+      ],
+      "bytes": 881700
+    },
+    {
+      "i": 196,
+      "method": "crop",
+      "detector_score": 0.879,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 597612
+    },
+    {
+      "i": 198,
+      "method": "crop",
+      "detector_score": 0.875,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        985
+      ],
+      "bytes": 237808
+    },
+    {
+      "i": 199,
+      "method": "crop",
+      "detector_score": 0.882,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 482952
+    },
+    {
+      "i": 200,
+      "method": "crop",
+      "detector_score": 0.88,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        985
+      ],
+      "bytes": 243264
+    },
+    {
+      "i": 202,
+      "method": "crop",
+      "detector_score": 0.871,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 382260
+    },
+    {
+      "i": 204,
+      "method": "crop",
+      "detector_score": 0.866,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 989838
+    },
+    {
+      "i": 205,
+      "method": "localized",
+      "detector_score": 0.883,
+      "original_size": [
+        2160,
+        3840
+      ],
+      "output_size": [
+        2160,
+        3840
+      ],
+      "bytes": 1370998
+    },
+    {
+      "i": 206,
+      "method": "localized",
+      "detector_score": 0.817,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1305270
+    },
+    {
+      "i": 210,
+      "method": "crop",
+      "detector_score": 0.785,
+      "original_size": [
+        2352,
+        1764
+      ],
+      "output_size": [
+        2352,
+        1619
+      ],
+      "bytes": 752450
+    },
+    {
+      "i": 211,
+      "method": "crop",
+      "detector_score": 0.872,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1284
+      ],
+      "bytes": 655450
+    },
+    {
+      "i": 214,
+      "method": "localized",
+      "detector_score": 0.874,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 659560
+    },
+    {
+      "i": 216,
+      "method": "localized",
+      "detector_score": 0.927,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 464328
+    },
+    {
+      "i": 217,
+      "method": "crop",
+      "detector_score": 0.891,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1335
+      ],
+      "bytes": 445874
+    },
+    {
+      "i": 218,
+      "method": "crop",
+      "detector_score": 0.841,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 955034
+    },
+    {
+      "i": 219,
+      "method": "crop",
+      "detector_score": 0.879,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 316764
+    },
+    {
+      "i": 221,
+      "method": "localized",
+      "detector_score": 0.879,
+      "original_size": [
+        2160,
+        3240
+      ],
+      "output_size": [
+        2160,
+        3240
+      ],
+      "bytes": 969382
+    },
+    {
+      "i": 224,
+      "method": "localized",
+      "detector_score": 0.802,
+      "original_size": [
+        1080,
+        1440
+      ],
+      "output_size": [
+        1080,
+        1440
+      ],
+      "bytes": 467192
+    },
+    {
+      "i": 226,
+      "method": "crop",
+      "detector_score": 0.812,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 620526
+    },
+    {
+      "i": 227,
+      "method": "localized",
+      "detector_score": 0.844,
+      "original_size": [
+        1928,
+        3428
+      ],
+      "output_size": [
+        1928,
+        3428
+      ],
+      "bytes": 1045870
+    },
+    {
+      "i": 228,
+      "method": "crop",
+      "detector_score": 0.83,
+      "original_size": [
+        2864,
+        2148
+      ],
+      "output_size": [
+        2864,
+        1976
+      ],
+      "bytes": 961858
+    },
+    {
+      "i": 229,
+      "method": "crop",
+      "detector_score": 0.815,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2011
+      ],
+      "bytes": 1168238
+    },
+    {
+      "i": 230,
+      "method": "localized",
+      "detector_score": 0.933,
+      "original_size": [
+        1080,
+        1620
+      ],
+      "output_size": [
+        1080,
+        1620
+      ],
+      "bytes": 66872
+    },
+    {
+      "i": 232,
+      "method": "crop",
+      "detector_score": 0.878,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        985
+      ],
+      "bytes": 251486
+    },
+    {
+      "i": 235,
+      "method": "localized",
+      "detector_score": 0.847,
+      "original_size": [
+        1536,
+        2048
+      ],
+      "output_size": [
+        1536,
+        2048
+      ],
+      "bytes": 375048
+    },
+    {
+      "i": 236,
+      "method": "localized",
+      "detector_score": 0.943,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 604626
+    },
+    {
+      "i": 238,
+      "method": "localized",
+      "detector_score": 0.965,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 388004
+    },
+    {
+      "i": 240,
+      "method": "localized",
+      "detector_score": 0.821,
+      "original_size": [
+        2158,
+        3836
+      ],
+      "output_size": [
+        2158,
+        3836
+      ],
+      "bytes": 1353462
+    },
+    {
+      "i": 241,
+      "method": "crop",
+      "detector_score": 0.846,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 1346082
+    },
+    {
+      "i": 244,
+      "method": "localized",
+      "detector_score": 0.828,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 331586
+    },
+    {
+      "i": 245,
+      "method": "localized",
+      "detector_score": 0.828,
+      "original_size": [
+        2160,
+        3840
+      ],
+      "output_size": [
+        2160,
+        3840
+      ],
+      "bytes": 1837222
+    },
+    {
+      "i": 246,
+      "method": "crop",
+      "detector_score": 0.852,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 651106
+    },
+    {
+      "i": 248,
+      "method": "crop",
+      "detector_score": 0.824,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2004
+      ],
+      "bytes": 1090668
+    },
+    {
+      "i": 249,
+      "method": "localized",
+      "detector_score": 0.793,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1038030
+    },
+    {
+      "i": 250,
+      "method": "crop",
+      "detector_score": 0.881,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 882104
+    },
+    {
+      "i": 251,
+      "method": "crop",
+      "detector_score": 0.774,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 507538
+    },
+    {
+      "i": 252,
+      "method": "crop",
+      "detector_score": 0.917,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 467552
+    },
+    {
+      "i": 254,
+      "method": "crop",
+      "detector_score": 0.759,
+      "original_size": [
+        2560,
+        1920
+      ],
+      "output_size": [
+        2560,
+        1762
+      ],
+      "bytes": 1559024
+    },
+    {
+      "i": 255,
+      "method": "localized",
+      "detector_score": 0.911,
+      "original_size": [
+        931,
+        1241
+      ],
+      "output_size": [
+        931,
+        1241
+      ],
+      "bytes": 211962
+    },
+    {
+      "i": 257,
+      "method": "crop",
+      "detector_score": 0.825,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2004
+      ],
+      "bytes": 168126
+    },
+    {
+      "i": 260,
+      "method": "localized",
+      "detector_score": 0.827,
+      "original_size": [
+        1364,
+        2424
+      ],
+      "output_size": [
+        1364,
+        2424
+      ],
+      "bytes": 576910
+    },
+    {
+      "i": 263,
+      "method": "crop",
+      "detector_score": 0.917,
+      "original_size": [
+        2004,
+        1440
+      ],
+      "output_size": [
+        2004,
+        1341
+      ],
+      "bytes": 839852
+    },
+    {
+      "i": 264,
+      "method": "crop",
+      "detector_score": 0.829,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        1000
+      ],
+      "bytes": 115926
+    },
+    {
+      "i": 265,
+      "method": "crop",
+      "detector_score": 0.833,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 906296
+    },
+    {
+      "i": 267,
+      "method": "crop",
+      "detector_score": 0.826,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2004
+      ],
+      "bytes": 2029402
+    },
+    {
+      "i": 269,
+      "method": "localized",
+      "detector_score": 0.845,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 1059820
+    },
+    {
+      "i": 271,
+      "method": "localized",
+      "detector_score": 0.93,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 586254
+    },
+    {
+      "i": 272,
+      "method": "localized",
+      "detector_score": 0.753,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 751378
+    },
+    {
+      "i": 274,
+      "method": "localized",
+      "detector_score": 0.84,
+      "original_size": [
+        1536,
+        2048
+      ],
+      "output_size": [
+        1536,
+        2048
+      ],
+      "bytes": 551470
+    },
+    {
+      "i": 275,
+      "method": "crop",
+      "detector_score": 0.835,
+      "original_size": [
+        2864,
+        2148
+      ],
+      "output_size": [
+        2864,
+        1976
+      ],
+      "bytes": 832874
+    },
+    {
+      "i": 278,
+      "method": "crop",
+      "detector_score": 0.892,
+      "original_size": [
+        1440,
+        1080
+      ],
+      "output_size": [
+        1440,
+        985
+      ],
+      "bytes": 485304
+    },
+    {
+      "i": 280,
+      "method": "crop",
+      "detector_score": 0.758,
+      "original_size": [
+        1200,
+        898
+      ],
+      "output_size": [
+        1200,
+        837
+      ],
+      "bytes": 193000
+    },
+    {
+      "i": 281,
+      "method": "localized",
+      "detector_score": 0.946,
+      "original_size": [
+        1440,
+        1920
+      ],
+      "output_size": [
+        1440,
+        1920
+      ],
+      "bytes": 606304
+    },
+    {
+      "i": 282,
+      "method": "crop",
+      "detector_score": 0.811,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 756796
+    },
+    {
+      "i": 283,
+      "method": "crop",
+      "detector_score": 0.866,
+      "original_size": [
+        2816,
+        2112
+      ],
+      "output_size": [
+        2816,
+        1961
+      ],
+      "bytes": 788300
+    },
+    {
+      "i": 286,
+      "method": "localized",
+      "detector_score": 0.839,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 954832
+    },
+    {
+      "i": 287,
+      "method": "crop",
+      "detector_score": 0.738,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1341
+      ],
+      "bytes": 673932
+    },
+    {
+      "i": 288,
+      "method": "crop",
+      "detector_score": 0.819,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 406588
+    },
+    {
+      "i": 293,
+      "method": "crop",
+      "detector_score": 0.777,
+      "original_size": [
+        2864,
+        2148
+      ],
+      "output_size": [
+        2864,
+        1976
+      ],
+      "bytes": 902072
+    },
+    {
+      "i": 295,
+      "method": "crop",
+      "detector_score": 0.9,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1332
+      ],
+      "bytes": 569176
+    },
+    {
+      "i": 296,
+      "method": "localized",
+      "detector_score": 0.96,
+      "original_size": [
+        2160,
+        2880
+      ],
+      "output_size": [
+        2160,
+        2880
+      ],
+      "bytes": 627996
+    },
+    {
+      "i": 298,
+      "method": "crop",
+      "detector_score": 0.778,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 725464
+    },
+    {
+      "i": 301,
+      "method": "crop",
+      "detector_score": 0.888,
+      "original_size": [
+        2304,
+        1728
+      ],
+      "output_size": [
+        2304,
+        1574
+      ],
+      "bytes": 539756
+    },
+    {
+      "i": 304,
+      "method": "crop",
+      "detector_score": 0.903,
+      "original_size": [
+        1600,
+        1200
+      ],
+      "output_size": [
+        1600,
+        1084
+      ],
+      "bytes": 193150
+    },
+    {
+      "i": 306,
+      "method": "crop",
+      "detector_score": 0.916,
+      "original_size": [
+        1920,
+        1440
+      ],
+      "output_size": [
+        1920,
+        1298
+      ],
+      "bytes": 578188
+    },
+    {
+      "i": 311,
+      "method": "localized",
+      "detector_score": 0.848,
+      "original_size": [
+        1536,
+        2048
+      ],
+      "output_size": [
+        1536,
+        2048
+      ],
+      "bytes": 484904
+    },
+    {
+      "i": 313,
+      "method": "crop",
+      "detector_score": 0.827,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2011
+      ],
+      "bytes": 1409302
+    },
+    {
+      "i": 319,
+      "method": "crop",
+      "detector_score": 0.784,
+      "original_size": [
+        3572,
+        2148
+      ],
+      "output_size": [
+        3572,
+        1979
+      ],
+      "bytes": 1067360
+    },
+    {
+      "i": 321,
+      "method": "crop",
+      "detector_score": 0.798,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        2004
+      ],
+      "bytes": 2053804
+    },
+    {
+      "i": 323,
+      "method": "crop",
+      "detector_score": 0.817,
+      "original_size": [
+        2880,
+        2160
+      ],
+      "output_size": [
+        2880,
+        1998
+      ],
+      "bytes": 1164510
+    }
+  ],
+  "removed_after_review": [
+    264,
+    6,
+    202,
+    236,
+    267,
+    214,
+    127
+  ]
+}

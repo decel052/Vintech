@@ -1,0 +1,1 @@
+VINTECH.az — 2027. Tam sayt. ZIP-i boş qovluğa çıxarın; index.html və assets qovluğu eyni səviyyədə olmalıdır. GitHub Desktop-da bu faylları repository qovluğuna köçürün. Əvvəlki ZIP-lər tələb olunmur. Qalereya fotoları modelə uyğun vizual nümunələrdir; real mənşəyi təsdiqlənən fotolarda mənbə məlumatları saxlanılır. Audit: gallery-audit.json və cleanup-audit.json.
