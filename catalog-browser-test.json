@@ -1,0 +1,22 @@
+{
+  "1440": {
+    "open": true,
+    "paging": true,
+    "zoom": true,
+    "page_select": true,
+    "fullscreen_layout": true,
+    "close": true,
+    "errors": [],
+    "preview_source": "embedded test bytes, not local navigation"
+  },
+  "390": {
+    "open": true,
+    "paging": true,
+    "zoom": true,
+    "page_select": true,
+    "fullscreen_layout": true,
+    "close": true,
+    "errors": [],
+    "preview_source": "embedded test bytes, not local navigation"
+  }
+}

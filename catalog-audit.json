@@ -1,0 +1,48 @@
+{
+  "site_items": 92,
+  "catalog_items": 92,
+  "excluded": [],
+  "stock_unconfirmed": 10,
+  "boxed": 23,
+  "pages": 24,
+  "price_sorted": true,
+  "images_verified": 92,
+  "missing_model_text": [],
+  "pdf_bytes": 5818320,
+  "preview_bytes": 2995418,
+  "old_pdf_pages": 10,
+  "old_pdf_bytes": 7595383,
+  "old_cover_count": 82,
+  "old_appended_models": 10,
+  "unchanged_original_files": 1024,
+  "changed_original_files": [
+    "assets/catalog.pdf",
+    "index.html"
+  ],
+  "missing_original_files": [],
+  "viewer_test": {
+    "1440": {
+      "open": true,
+      "paging": true,
+      "zoom": true,
+      "page_select": true,
+      "fullscreen_layout": true,
+      "close": true,
+      "errors": [],
+      "preview_source": "embedded test bytes, not local navigation"
+    },
+    "390": {
+      "open": true,
+      "paging": true,
+      "zoom": true,
+      "page_select": true,
+      "fullscreen_layout": true,
+      "close": true,
+      "errors": [],
+      "preview_source": "embedded test bytes, not local navigation"
+    }
+  },
+  "js_syntax_checked": 16,
+  "full_site_browser_navigation": "Blocked by environment administrator; viewer tested separately with embedded page bytes.",
+  "pdf_download": "Local path and archive entry verified, real browser download not verified."
+}

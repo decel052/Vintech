@@ -1,0 +1,54 @@
+{
+  "product_descriptions": 92,
+  "az_profile_blocks": 75,
+  "copy_dictionary": 90,
+  "catalog_pages": 10,
+  "sources": "Original website inventory; editorial research, not independent specification verification.",
+  "additional_copy_replacements": 63,
+  "products_verified": 92,
+  "unique_descriptions": 92,
+  "original_product_fields_preserved": true,
+  "spec_extraction_differences": 0,
+  "unchanged_non_catalog_assets": 1019,
+  "unchanged_stylesheets": 10,
+  "js_blocks_syntax_pass": 16,
+  "missing_asset_paths": [
+    "assets/css/app.css",
+    "assets/js/app.js",
+    "assets/js/data.js"
+  ],
+  "pdf_pages": 10,
+  "pdf_product_links": 92,
+  "pdf_price_sort": true,
+  "instagram_pngs": 10,
+  "instagram_dimensions": "1080x1920",
+  "catalog_component_test": {
+    "1440": {
+      "open": true,
+      "paging": true,
+      "zoom": true,
+      "page_select": true,
+      "fullscreen_layout": true,
+      "close": true,
+      "errors": [],
+      "preview_source": "embedded test bytes, not local navigation"
+    },
+    "390": {
+      "open": true,
+      "paging": true,
+      "zoom": true,
+      "page_select": true,
+      "fullscreen_layout": true,
+      "close": true,
+      "errors": [],
+      "preview_source": "embedded test bytes, not local navigation"
+    }
+  },
+  "limitations": [
+    "Full-site browser navigation not tested in this turn.",
+    "Existing screenshots embedded in Instagram retain interface text rendered in those screenshots.",
+    "Not all technical specifications independently verified; source catalogue facts preserved.",
+    "Dense 10-page catalogue may require zoom on phones.",
+    "Azerbaijani copy substantially edited; not an independent professional proofread of every string."
+  ]
+}
