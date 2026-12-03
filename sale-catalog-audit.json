@@ -1,0 +1,11 @@
+{
+  "source": "Refined 2027",
+  "pages": 10,
+  "models": 92,
+  "all_pdf_prices_unchanged": true,
+  "all_pdf_links_unchanged": true,
+  "noncatalog_assets_unchanged": 1019,
+  "html_changes": "catalog help translations and download filename only",
+  "js_syntax_passed": 16,
+  "viewer_assets": 10
+}

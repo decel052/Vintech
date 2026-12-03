@@ -1,0 +1,17 @@
+{
+  "source": "VINTECH_Brand_2027",
+  "original_product_array_identical": true,
+  "discount_calculation_identical": true,
+  "original_gallery_data_identical": true,
+  "unchanged_non_catalog_assets": 1019,
+  "js_syntax_passed": 16,
+  "pdf_pages": 10,
+  "product_links_preserved": 92,
+  "pdf_price_values_unchanged": true,
+  "all_pdf_urls_correct": true,
+  "instagram_pngs": 10,
+  "instagram_pages_2_to_8_original_content_pixels_preserved": true,
+  "rounding_copy_removed_from_customer_materials": true,
+  "storyboard_limitation": "Original storyboard source unavailable; corrected end-card and text instructions supplied.",
+  "browser_limitation": "Full site not retested in browser in this turn; existing functionality preserved by narrowly scoped changes."
+}
